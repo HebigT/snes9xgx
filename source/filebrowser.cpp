@@ -844,6 +844,7 @@ static int DeviceIcon(int deviceId)
 		case DEVICE_SD_SLOTB:
 		case DEVICE_SD_PORT2:
 		case DEVICE_SD_GCLOADER:
+		case DEVICE_SD_FLIPPY:
 			return ICON_SD;
 		case DEVICE_USB:
 		case DEVICE_USB2:

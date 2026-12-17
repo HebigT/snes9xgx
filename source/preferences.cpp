@@ -763,7 +763,8 @@ static int GetPrefsDeviceCandidates(int outDevices[MAX_STORAGE_DEVICES])
 static int GetPrefsSubfolderCandidates(int device, const char * outFolders[2])
 {
 	if(device == DEVICE_SD_SLOTA || device == DEVICE_SD_SLOTB ||
-	   device == DEVICE_SD_PORT2 || device == DEVICE_SD_GCLOADER)
+	   device == DEVICE_SD_PORT2 || device == DEVICE_SD_GCLOADER ||
+	   device == DEVICE_SD_FLIPPY)
 	{
 		outFolders[0] = APPFOLDER;
 		return 1;

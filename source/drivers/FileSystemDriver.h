@@ -27,6 +27,7 @@ enum Device
 	DEVICE_SD_SLOTB,     //!< GameCube memory card slot B
 	DEVICE_SD_PORT2,     //!< GameCube SD Gecko in memory card slot B
 	DEVICE_SD_GCLOADER,
+	DEVICE_SD_FLIPPY,    //!< GameCube FlippyDrive microSD card (flippy:/)
 	DEVICE_LENGTH
 };
 

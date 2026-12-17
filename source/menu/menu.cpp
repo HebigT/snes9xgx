@@ -4314,6 +4314,7 @@ static int MenuSettingsStorage()
 			else if (EmuSettings.loadDevice == DEVICE_SD_SLOTB) sprintf (options.value[0],"SD Gecko Slot B");
 			else if (EmuSettings.loadDevice == DEVICE_SD_PORT2) sprintf (options.value[0],"SD in SP2");
 			else if (EmuSettings.loadDevice == DEVICE_SD_GCLOADER) sprintf (options.value[0],"GC Loader");
+			else if (EmuSettings.loadDevice == DEVICE_SD_FLIPPY) sprintf (options.value[0],"FlippyDrive");
 
 			if (EmuSettings.saveDevice == DEVICE_AUTO) sprintf (options.value[1],"Auto Detect");
 			else if (EmuSettings.saveDevice == DEVICE_SD) sprintf (options.value[1],"SD");
@@ -4323,6 +4324,7 @@ static int MenuSettingsStorage()
 			else if (EmuSettings.saveDevice == DEVICE_SD_SLOTB) sprintf (options.value[1],"SD Gecko Slot B");
 			else if (EmuSettings.saveDevice == DEVICE_SD_PORT2) sprintf (options.value[1],"SD in SP2");
 			else if (EmuSettings.saveDevice == DEVICE_SD_GCLOADER) sprintf (options.value[1],"GC Loader");
+			else if (EmuSettings.saveDevice == DEVICE_SD_FLIPPY) sprintf (options.value[1],"FlippyDrive");
 
 			CopyString(options.value[2], 35, EmuSettings.loadFolder);
 			CopyString(options.value[3], 35, EmuSettings.saveFolder);

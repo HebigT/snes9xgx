@@ -23,6 +23,7 @@ BUILD		:=	build_gc
 CORE_SOURCES	:=	source/snes9x source/snes9x/apu
 SOURCES		:=	source source/menu source/libgui source/widgets source/coverflow source/utils source/utils/sz \
 				source/drivers source/drivers/ogc source/drivers/ogc/gamecube source/drivers/ogc/gamecube/vm \
+				source/drivers/ogc/gamecube/flippy \
 				$(CORE_SOURCES)
 DATA		:=	data/images data/fonts data/lang data/sounds
 INCLUDES	:=	source source/snes9x
